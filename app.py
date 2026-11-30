@@ -85,7 +85,7 @@ db.init_app(app)
 UPLOAD_DIR.mkdir(exist_ok=True)
 
 NAV = {  # (label, endpoint, Bootstrap icon)
-    TECH: [("Dashboard", "dashboard", "speedometer2"), ("Vehicle Registry", "vehicles", "truck-front"),
+    TECH: [("Dashboard", "dashboard", "speedometer2"), ("Vehicles", "vehicles", "truck-front"),
            ("AutoAssist Chat", "chat", "chat-dots"),
            ("Fault Codes", "fault_codes", "exclamation-diamond"),
            ("My Work Orders", "orders", "clipboard-check")],
